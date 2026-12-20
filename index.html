@@ -82,7 +82,7 @@ nav a.cta{background:var(--acc);color:#0f2a30;font-weight:600}
 .vsteps .pics{margin-top:14px}
 .meas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px;margin:6px 0 0}
 .meas div{background:var(--bg);border-left:4px solid var(--acc);border-radius:10px;padding:10px 14px}
-.meas b{display:block;color:var(--g);font-weight:600}.meas span{font-size:14px;color:var(--soft)}
+.meas{margin-top:12px}.meas b{display:block;color:var(--g);font-weight:600}.meas small{font-size:12px;font-weight:500;color:#8a6a24;background:#f7efdc;border-radius:6px;padding:1px 6px;margin-left:4px}.meas span{font-size:14px;color:var(--soft)}
 .pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:640px;margin:8px 0 4px}
 .pics figure{margin:0}.pics img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:14px}
 .pics.land{max-width:1000px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}.pics.land img{aspect-ratio:3/2}
@@ -139,6 +139,12 @@ footer .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24
 footer p{margin:0 0 .4em}
 footer .ph{color:#0f2a30}
 .banner{background:#0f2a30;color:#fff;text-align:center;font-size:14px;padding:8px 16px}
+.pics img{cursor:zoom-in;transition:transform .2s}.pics img:hover{transform:scale(1.02)}
+#lb{border:0;padding:0;background:none;max-width:94vw;max-height:94vh;overflow:visible}
+#lb::backdrop{background:rgba(10,25,28,.88)}
+#lb img{display:block;max-width:94vw;max-height:88vh;width:auto;height:auto;border-radius:12px}
+#lb p{color:#fff;text-align:center;font-size:14px;margin:10px auto 0;max-width:60ch}
+#lb button{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;color:#0f2a30;font-size:22px;line-height:1;cursor:pointer}
 </style>
 </head>
 <body>
@@ -189,7 +195,7 @@ footer .ph{color:#0f2a30}
   <div class="dur"><div><strong>1 ora</strong><span>prima visita</span></div><div><strong>30 min</strong><span>visita di controllo</span></div><div><strong>entro 7 giorni</strong><span>invio del piano alimentare</span></div><div><strong>ogni 30 giorni circa</strong><span>controlli</span></div></div>
   <ol class="vsteps">
    <li><h3>Ci conosciamo</h3><p>Partiamo dalla tua vita di tutti i giorni: lavoro e orari, sonno, famiglia, attività fisica, gusti e abitudini a tavola. Poi la storia clinica e le eventuali terapie.</p><div class="pics sq"><figure><img src="img/anamnesi-4.jpg" alt="Colloquio iniziale: il nutrizionista ascolta il paziente seduto alla scrivania" loading="lazy" style="object-position:50% 30%"></figure><figure><img src="img/anamnesi-2.jpg" alt="Appunti presi a mano durante la visita, con il computer sullo sfondo" loading="lazy" style="object-position:50% 50%"></figure><figure><img src="img/anamnesi-3.jpg" alt="Il nutrizionista spiega al paziente i dati mostrati sul computer" loading="lazy" style="object-position:60% 40%"></figure></div></li>
-   <li><h3>Misuriamo</h3><div class="meas"><div><b>Peso</b><span>e il suo andamento</span></div><div><b>Circonferenze</b><span>come cambiano i volumi</span></div><div><b>Plicometria</b><span>il grasso sottocutaneo</span></div><div><b>BIVA</b><span>tessuti e idratazione, facoltativa</span></div></div><div class="pics sq four"><figure><img src="img/circonferenze-misura.jpg" alt="Il nutrizionista misura con il metro la circonferenza del braccio di un paziente" loading="lazy" style="object-position:40% 50%"></figure><figure><img src="img/plicometria.jpg" alt="Misurazione di una plica cutanea sul braccio con il plicometro" loading="lazy" style="object-position:50% 50%"></figure><figure><img src="img/biva-misurazione.jpg" alt="Misurazione con bioimpedenziometro: elettrodi su mano e piede del paziente disteso sul lettino" loading="lazy" style="object-position:50% 50%"></figure><figure><img src="img/biva-analisi.jpg" alt="Bioimpedenziometro sulla scrivania accanto al computer durante l'analisi dei dati" loading="lazy" style="object-position:50% 50%"></figure></div></li>
+   <li><h3>Misuriamo</h3><p>Misure semplici e non invasive, che ripetiamo ai controlli per vedere come cambia il corpo nel tempo, non solo il peso.</p><div class="meas"><div><b>Peso</b><span>Lo rilevo a ogni visita per seguirne l'andamento.</span></div><div><b>Circonferenze</b><span>Con il metro, in alcuni punti del corpo: mostrano come si distribuiscono i volumi e come cambiano.</span></div><div><b>Plicometria</b><span>Con il plicometro misuro lo spessore delle pliche della pelle, per stimare il grasso sottocutaneo.</span></div><div><b>BIVA <small>facoltativa</small></b><span>Da sdraiati, con elettrodi su mano e piede: una corrente debolissima, che non si sente, dà informazioni su tessuti e idratazione.</span></div></div><div class="pics sq four"><figure><img src="img/circonferenze-misura.jpg" alt="Il nutrizionista misura con il metro la circonferenza del braccio di un paziente" loading="lazy" style="object-position:40% 50%"></figure><figure><img src="img/plicometria.jpg" alt="Misurazione di una plica cutanea sul braccio con il plicometro" loading="lazy" style="object-position:50% 50%"></figure><figure><img src="img/biva-misurazione.jpg" alt="Misurazione con bioimpedenziometro: elettrodi su mano e piede del paziente disteso sul lettino" loading="lazy" style="object-position:50% 50%"></figure><figure><img src="img/biva-analisi.jpg" alt="Bioimpedenziometro sulla scrivania accanto al computer durante l'analisi dei dati" loading="lazy" style="object-position:50% 50%"></figure></div></li>
    <li><h3>Fissiamo gli obiettivi</h3><p>Stimo il tuo fabbisogno energetico e insieme scegliamo obiettivi realistici, compatibili con gusti, orari e impegni.</p></li>
    <li><h3>Ricevi il tuo piano</h3><p>Entro 7 giorni, con porzioni chiare e facile da seguire ogni giorno.</p></li>
    <li><h3>Ci rivediamo</h3><p>Ogni 30 giorni circa confrontiamo le misure, parliamo delle difficoltà e aggiorniamo il piano.</p></li>
@@ -300,6 +306,13 @@ const faq=[
 ];
 document.getElementById('faq').innerHTML=faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
 }
+
+{const d=document.createElement('dialog');d.id='lb';d.innerHTML='<button type="button" aria-label="Chiudi">×</button><img alt=""><p></p>';document.body.append(d);
+const im=d.querySelector('img'),cap=d.querySelector('p');
+document.querySelectorAll('.pics img').forEach(i=>{i.tabIndex=0;i.setAttribute('role','button');
+const open=()=>{im.src=i.currentSrc||i.src;im.alt=i.alt;cap.textContent=i.closest('figure')?.querySelector('figcaption')?.textContent||'';d.showModal()};
+i.addEventListener('click',open);i.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}})});
+d.addEventListener('click',()=>d.close());}
 </script>
 </body>
 </html>
