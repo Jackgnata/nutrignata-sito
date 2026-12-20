@@ -51,7 +51,7 @@ nav a.cta{background:var(--acc);color:#0f2a30;font-weight:600}
 .two{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:start}
 @media(max-width:760px){.two{grid-template-columns:1fr}}
 .photo{margin:0}.photo img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:65% 30%;border-radius:20px}
-.quote{margin:8px 0 28px;padding:4px 0 4px 20px;border-left:4px solid var(--acc);font-size:clamp(19px,2vw,22px);line-height:1.4;font-weight:500;color:var(--ink);max-width:40ch}
+.quote{margin:32px 0 28px;padding:4px 0 4px 20px;border-left:4px solid var(--acc);font-size:clamp(19px,2vw,22px);line-height:1.4;font-weight:500;color:var(--ink);max-width:40ch}
 .creds{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
 .cert{margin:8px 0 2px;max-width:300px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:0 12px;font-size:14px}.cert summary{padding:8px 0;font-weight:600;min-height:36px}.cert[open]{padding-bottom:14px}.cert img{width:100%;height:auto;border-radius:10px;box-shadow:0 4px 18px #0002}.cert figcaption{font-size:13.5px;color:var(--soft);margin-top:6px}
 .creds li{padding:12px 16px;border-left:3px solid #1d6573;background:var(--g2);border-radius:0 10px 10px 0}
@@ -73,24 +73,26 @@ nav a.cta{background:var(--acc);color:#0f2a30;font-weight:600}
 .dur div{background:var(--g);color:#fff;border-radius:14px;padding:16px 18px}
 .dur strong{display:block;font-family:Montserrat,sans-serif;font-size:22px;font-weight:600;line-height:1.15}
 .dur span{color:#c9e0e4;font-size:14px}
-.vsteps{list-style:none;padding:0;margin:32px 0 0;counter-reset:v}
-.vsteps>li{counter-increment:v;position:relative;padding:0 0 28px 64px}
-.vsteps>li::before{content:counter(v);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;font-family:Montserrat,sans-serif;font-size:20px;z-index:1}
-.vsteps>li::after{content:"";position:absolute;left:21px;top:44px;bottom:0;width:2px;background:var(--line)}
-.vsteps>li:last-child::after{display:none}
-.vsteps h3{padding-top:10px}
-.vsteps p,.meas{color:var(--soft);max-width:70ch}
-.meas{padding-left:1.1em;margin:0 0 1em}.meas li{margin-bottom:.5em}.meas strong{color:var(--ink)}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--soft)}
+.vsteps{list-style:none;padding:0;margin:32px 0 0;counter-reset:v;display:grid;gap:14px}
+.vsteps>li{counter-increment:v;position:relative;padding:20px 22px 20px 82px;background:var(--g2);border-radius:18px}
+.vsteps>li::before{content:counter(v);position:absolute;left:20px;top:18px;width:44px;height:44px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;font-family:Montserrat,sans-serif;font-size:20px;font-weight:600}
+.vsteps h3{padding-top:10px;color:var(--g);margin-bottom:.3em}
+.vsteps p{color:var(--ink);max-width:70ch;margin-bottom:0}
+.vsteps .pics{margin-top:14px}
+.meas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px;margin:6px 0 0}
+.meas div{background:var(--bg);border-left:4px solid var(--acc);border-radius:10px;padding:10px 14px}
+.meas b{display:block;color:var(--g);font-weight:600}.meas span{font-size:14px;color:var(--soft)}
 .pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:640px;margin:8px 0 4px}
 .pics figure{margin:0}.pics img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:14px}
 .pics.land{max-width:1000px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}.pics.land img{aspect-ratio:3/2}
-.pics.sq{max-width:1000px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}.pics.sq img{aspect-ratio:1/1}
+.pics.sq{max-width:820px;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.pics.sq img{aspect-ratio:1/1}.pics.sq.four{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:600px){.pics.sq.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .pics figcaption{font-size:13.5px;color:var(--soft);margin-top:6px}
 .close{font-family:Montserrat,sans-serif;font-size:clamp(20px,2.4vw,26px);line-height:1.3;max-width:40ch;margin:8px 0 28px;color:var(--ink)}
 .princ{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:16px;margin-bottom:28px}
-.princ div{border-top:3px solid var(--acc);padding-top:14px}
-.princ p{color:var(--soft);margin:0}
-.bring{margin-top:16px;padding:20px 24px;border-radius:16px;background:var(--g2)}
+.princ div{background:var(--g);color:#fff;border-radius:16px;padding:18px 20px}.princ h3{color:var(--acc);font-size:17.5px}
+.princ p{color:#d9e8ea;margin:0;font-size:15px}
+.bring{margin-top:16px;padding:20px 24px;border-radius:16px;background:#f7efdc;color:#0f2a30}
 .bring ul{margin:.3em 0 0;padding-left:1.2em}
 /* dove */
 .places{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:28px}
@@ -115,7 +117,7 @@ nav a.cta{background:var(--acc);color:#0f2a30;font-weight:600}
 .place .dot{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:8px;vertical-align:-1px}
 .place.main{border:2px solid #1d6573}
 .tag{display:inline-block;font-size:13px;font-weight:600;background:#1d6573;color:#fff;border-radius:999px;padding:2px 10px;margin-bottom:8px}
-@media(max-width:600px){.wr,.wh{grid-template-columns:3.2em minmax(0,1fr)}.tl span{font-size:0;padding:0}.fri .tl span{font-size:12px;padding:0 6px}}
+@media(max-width:600px){.vsteps>li{padding:16px 16px 18px 16px}.vsteps>li::before{position:static;margin-bottom:6px;width:38px;height:38px;font-size:17px}.vsteps h3{padding-top:0}.wr,.wh{grid-template-columns:3.2em minmax(0,1fr)}.tl span{font-size:0;padding:0}.fri .tl span{font-size:12px;padding:0 6px}}
 /* faq */
 details{border-bottom:1px solid var(--line);padding:4px 0}
 summary{cursor:pointer;font-weight:600;padding:14px 0;min-height:44px;list-style-position:outside}
@@ -182,15 +184,15 @@ footer .ph{color:#0f2a30}
 </div></section>
 
 <section class="band" id="prima-visita"><div class="in">
-  <h2>Come si svolge la prima visita nutrizionale</h2>
-  <p>La prima visita rappresenta il punto di partenza di un percorso nutrizionale personalizzato. È un momento dedicato alla conoscenza della persona, alla valutazione delle sue abitudini e alla definizione di una strategia alimentare costruita sulle sue esigenze, sui suoi obiettivi e sul suo stile di vita.</p>
+  <h2>Come si svolge la prima visita</h2>
+  <p class="lead">Un'ora per conoscerci, misurare e decidere insieme da dove partire.</p>
   <div class="dur"><div><strong>1 ora</strong><span>prima visita</span></div><div><strong>30 min</strong><span>visita di controllo</span></div><div><strong>entro 7 giorni</strong><span>invio del piano alimentare</span></div><div><strong>ogni 30 giorni circa</strong><span>controlli</span></div></div>
   <ol class="vsteps">
-   <li><h3>Anamnesi e conoscenza della persona</h3><p>La prima fase consiste in un'anamnesi approfondita, durante la quale vengono raccolte informazioni relative alla storia clinica e nutrizionale, alle eventuali patologie, all'assunzione di farmaci e integratori e alla presenza di possibili fattori di rischio.</p><p>Vengono inoltre analizzati lo stile di vita, le abitudini alimentari, l'attività fisica, la qualità del sonno e l'organizzazione della giornata. Questo permette di individuare eventuali criticità e comprendere quali aspetti possano essere migliorati.</p><div class="pics sq"><figure><img src="img/anamnesi-4.jpg" alt="Colloquio iniziale: il nutrizionista ascolta il paziente seduto alla scrivania" loading="lazy" style="object-position:50% 30%"><figcaption>Il colloquio: abitudini, storia clinica, obiettivi</figcaption></figure><figure><img src="img/anamnesi-2.jpg" alt="Appunti presi a mano durante la visita, con il computer sullo sfondo" loading="lazy" style="object-position:50% 50%"><figcaption>Gli appunti della visita</figcaption></figure><figure><img src="img/anamnesi-3.jpg" alt="Il nutrizionista spiega al paziente i dati mostrati sul computer" loading="lazy" style="object-position:60% 40%"><figcaption>I dati si guardano e si commentano insieme</figcaption></figure></div></li>
-   <li><h3>Valutazione antropometrica e composizione corporea</h3><p>Si procede successivamente con una valutazione delle caratteristiche corporee attraverso diverse misurazioni:</p><ul class="meas"><li><strong>Peso corporeo</strong>: rilevazione del peso e valutazione del suo andamento.</li><li><strong>Circonferenze corporee</strong>: misurazione di specifici distretti corporei per valutare la distribuzione dei volumi e monitorarne le variazioni nel tempo.</li><li><strong>Plicometria</strong>: rilevazione dello spessore delle pliche cutanee per ottenere indicazioni sulla distribuzione del tessuto adiposo sottocutaneo.</li><li><strong>Bioimpedenziometria vettoriale (BIVA)</strong>: esame facoltativo e non invasivo che, attraverso il passaggio di una corrente elettrica a bassissima intensità, permette di ottenere informazioni sulle caratteristiche dei tessuti corporei e sullo stato di idratazione.</li></ul><div class="pics land"><figure><img src="img/circonferenze-misura.jpg" alt="Il nutrizionista misura con il metro la circonferenza del braccio di un paziente" loading="lazy" width="1200" height="800"><figcaption>Misurazione delle circonferenze</figcaption></figure><figure><img src="img/plicometria.jpg" alt="Misurazione di una plica cutanea sul braccio con il plicometro" loading="lazy" width="1200" height="800"><figcaption>Plicometria: lo spessore delle pliche si misura con il plicometro</figcaption></figure></div><div class="pics"><figure><img src="img/biva-misurazione.jpg" alt="Misurazione con bioimpedenziometro: elettrodi su mano e piede del paziente disteso sul lettino" loading="lazy" width="900" height="1350"><figcaption>BIVA (facoltativa, su richiesta): la misurazione si fa da sdraiati sul lettino</figcaption></figure><figure><img src="img/biva-analisi.jpg" alt="Bioimpedenziometro sulla scrivania accanto al computer durante l'analisi dei dati" loading="lazy" width="900" height="1350"><figcaption>I dati della BIVA vengono analizzati subito al computer</figcaption></figure></div></li>
-   <li><h3>Valutazione del fabbisogno energetico e definizione degli obiettivi</h3><p>Sulla base delle informazioni raccolte e delle misurazioni effettuate viene stimato il fabbisogno energetico individuale.</p><p>Insieme si definiscono gli obiettivi del percorso nutrizionale, valutando le strategie più adatte per raggiungerli. Particolare attenzione viene dedicata alla sostenibilità del percorso e alla sua compatibilità con le abitudini, le preferenze alimentari e gli impegni quotidiani.</p></li>
-   <li><h3>Elaborazione del piano alimentare personalizzato</h3><p>Al termine della visita vengono definite le linee guida per la costruzione del piano alimentare, che sarà elaborato tenendo conto di tutte le informazioni emerse durante il colloquio.</p><p>Il piano alimentare personalizzato verrà inviato entro una settimana dalla prima visita, così da permettere di iniziare il percorso con indicazioni precise e adeguate alle proprie esigenze.</p></li>
-   <li><h3>Visite di controllo e monitoraggio</h3><p>Il percorso prosegue con visite di controllo, generalmente ogni 30 giorni circa, durante le quali vengono valutati i progressi raggiunti attraverso il confronto delle misurazioni e l'analisi delle difficoltà eventualmente incontrate.</p><p>Questi incontri rappresentano un'occasione per verificare l'efficacia della strategia adottata, apportare eventuali modifiche al piano alimentare e adattarlo alle nuove esigenze della persona.</p></li>
+   <li><h3>Ci conosciamo</h3><p>Partiamo dalla tua vita di tutti i giorni: lavoro e orari, sonno, famiglia, attività fisica, gusti e abitudini a tavola. Poi la storia clinica e le eventuali terapie.</p><div class="pics sq"><figure><img src="img/anamnesi-4.jpg" alt="Colloquio iniziale: il nutrizionista ascolta il paziente seduto alla scrivania" loading="lazy" style="object-position:50% 30%"></figure><figure><img src="img/anamnesi-2.jpg" alt="Appunti presi a mano durante la visita, con il computer sullo sfondo" loading="lazy" style="object-position:50% 50%"></figure><figure><img src="img/anamnesi-3.jpg" alt="Il nutrizionista spiega al paziente i dati mostrati sul computer" loading="lazy" style="object-position:60% 40%"></figure></div></li>
+   <li><h3>Misuriamo</h3><div class="meas"><div><b>Peso</b><span>e il suo andamento</span></div><div><b>Circonferenze</b><span>come cambiano i volumi</span></div><div><b>Plicometria</b><span>il grasso sottocutaneo</span></div><div><b>BIVA</b><span>tessuti e idratazione, facoltativa</span></div></div><div class="pics sq four"><figure><img src="img/circonferenze-misura.jpg" alt="Il nutrizionista misura con il metro la circonferenza del braccio di un paziente" loading="lazy" style="object-position:40% 50%"></figure><figure><img src="img/plicometria.jpg" alt="Misurazione di una plica cutanea sul braccio con il plicometro" loading="lazy" style="object-position:50% 50%"></figure><figure><img src="img/biva-misurazione.jpg" alt="Misurazione con bioimpedenziometro: elettrodi su mano e piede del paziente disteso sul lettino" loading="lazy" style="object-position:50% 50%"></figure><figure><img src="img/biva-analisi.jpg" alt="Bioimpedenziometro sulla scrivania accanto al computer durante l'analisi dei dati" loading="lazy" style="object-position:50% 50%"></figure></div></li>
+   <li><h3>Fissiamo gli obiettivi</h3><p>Stimo il tuo fabbisogno energetico e insieme scegliamo obiettivi realistici, compatibili con gusti, orari e impegni.</p></li>
+   <li><h3>Ricevi il tuo piano</h3><p>Entro 7 giorni, con porzioni chiare e facile da seguire ogni giorno.</p></li>
+   <li><h3>Ci rivediamo</h3><p>Ogni 30 giorni circa confrontiamo le misure, parliamo delle difficoltà e aggiorniamo il piano.</p></li>
   </ol>
   <blockquote class="quote">L'obiettivo non è seguire un paziente per sempre, ma costruire insieme abitudini equilibrate e sostenibili, così che non abbia mai più bisogno di rivolgersi a un nutrizionista.</blockquote>
   <div class="princ">
