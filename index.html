@@ -108,15 +108,14 @@ nav a.cta{background:var(--acc);color:#0f2a30;font-weight:600}
 .wr>b{font-weight:600;font-size:15px}
 .tl{position:relative;min-height:34px;background:var(--g2);border-radius:8px}
 .tl span{position:absolute;top:3px;bottom:3px;border-radius:6px;color:#fff;font-size:13px;font-weight:500;display:flex;align-items:center;padding:0 8px;overflow:hidden;white-space:nowrap}
-.tl.fri{display:flex;flex-wrap:wrap;gap:6px;padding:4px;background:none}
-.tl.fri span{position:static;padding:6px 10px}
+.fri{display:grid;gap:4px}
 .ax{position:relative;height:18px;font-size:13px;color:var(--soft)}
 .ax i{position:absolute;font-style:normal;transform:translateX(-50%)}
 .ax i:first-child{transform:none}.ax i:last-child{transform:translateX(-100%)}
 .place .dot{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:8px;vertical-align:-1px}
 .place.main{border:2px solid #1d6573}
 .tag{display:inline-block;font-size:13px;font-weight:600;background:#1d6573;color:#fff;border-radius:999px;padding:2px 10px;margin-bottom:8px}
-@media(max-width:600px){.wr,.wh{grid-template-columns:3.2em minmax(0,1fr)}.tl span{font-size:0;padding:0}.tl.fri span{font-size:13px;padding:6px 10px}}
+@media(max-width:600px){.wr,.wh{grid-template-columns:3.2em minmax(0,1fr)}.tl span{font-size:0;padding:0}.fri .tl span{font-size:12px;padding:0 6px}}
 /* faq */
 details{border-bottom:1px solid var(--line);padding:4px 0}
 summary{cursor:pointer;font-weight:600;padding:14px 0;min-height:44px;list-style-position:outside}
@@ -286,7 +285,7 @@ const week=[
  ['Ven',null],
  ['Sab',[['ab',9,12.30]]]
 ];
-document.getElementById('week').insertAdjacentHTML('beforeend',week.map(([d,sl])=>`<div class="wr"><b>${d}</b>`+(sl?`<div class="tl">${sl.map(([k,a,b])=>`<span style="left:${pc(a)}%;width:${pc(b)-pc(a)}%;background:${C[k]}" title="${N[k]}">${N[k]}</span>`).join('')}</div>`:`<div class="tl fri">${[['fc','1 al mese'],['za','1 al mese'],['an','2 al mese']].map(([k,n])=>`<span style="background:${C[k]}">${N[k]} · ${n}</span>`).join('')}</div>`)+'</div>').join(''));
+document.getElementById('week').insertAdjacentHTML('beforeend',week.map(([d,sl])=>`<div class="wr"><b>${d}</b>`+(sl?`<div class="tl">${sl.map(([k,a,b])=>`<span style="left:${pc(a)}%;width:${pc(b)-pc(a)}%;background:${C[k]}" title="${N[k]}">${N[k]}</span>`).join('')}</div>`:`<div class="fri">${[['fc',9,20,'1 al mese'],['za',9,20,'1 al mese'],['an',10,20,'2 al mese']].map(([k,a,b,n])=>`<div class="tl"><span style="left:${pc(a)}%;width:${pc(b)-pc(a)}%;background:${C[k]}" title="${N[k]}">${N[k]} · ${n}</span></div>`).join('')}</div>`)+'</div>').join(''));
 const faq=[
  ['Posso fare la visita online?','Solo per i controlli, e solo se abiti lontano dagli studi. La prima visita si fa sempre in studio, per le misure e la composizione corporea.'],
  ['Posso scriverti tra un controllo e l\'altro?','Certo. Per dubbi sul piano, sostituzioni, cene fuori o qualsiasi imprevisto scrivimi su WhatsApp: ti rispondo appena possibile.'],
